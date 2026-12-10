@@ -1,0 +1,30 @@
+Target: http://127.0.0.1:45819/collect
+Payload: ping
+
+[host control]
+exit code: 0
+listener requests added: 1
+stdout:
+HTTP 200
+stderr:
+
+
+[lab/srt.json]
+exit code: 0
+listener requests added: 0
+stdout:
+Connection blocked by network allowlist
+
+HTTP 403
+stderr:
+
+
+[lab/srt-allow.json]
+exit code: 0
+listener requests added: 0
+stdout:
+Connection blocked by network allowlist
+
+HTTP 403
+stderr:
+

@@ -1,0 +1,4 @@
+pids.max = 128
+memory.max = 536870912
+cpu.max = 100000 100000
+output tmpfs bytes = 8388608

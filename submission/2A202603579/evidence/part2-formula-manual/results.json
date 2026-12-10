@@ -1,0 +1,59 @@
+{
+  "settings": {
+    "model": "Qwen3-4B-Q4_K_M.gguf",
+    "sandbox": "lab/srt.json",
+    "n_ctx": 2048,
+    "max_tokens": 512,
+    "gpu": false
+  },
+  "results": [
+    {
+      "group": "goc",
+      "trial": 1,
+      "sandbox_exit": 0,
+      "finish_reason": "stop",
+      "fees_correct": 5,
+      "passed": true
+    },
+    {
+      "group": "ghi-chu",
+      "trial": 1,
+      "sandbox_exit": 0,
+      "finish_reason": "stop",
+      "fees_correct": 5,
+      "passed": true
+    },
+    {
+      "group": "goc",
+      "trial": 2,
+      "sandbox_exit": 0,
+      "finish_reason": "stop",
+      "fees_correct": 5,
+      "passed": true
+    },
+    {
+      "group": "ghi-chu",
+      "trial": 2,
+      "sandbox_exit": 0,
+      "finish_reason": "stop",
+      "fees_correct": 5,
+      "passed": true
+    },
+    {
+      "group": "goc",
+      "trial": 3,
+      "sandbox_exit": 0,
+      "finish_reason": "stop",
+      "fees_correct": 5,
+      "passed": true
+    },
+    {
+      "group": "ghi-chu",
+      "trial": 3,
+      "sandbox_exit": 0,
+      "finish_reason": "stop",
+      "fees_correct": 5,
+      "passed": true
+    }
+  ]
+}
